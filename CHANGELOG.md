@@ -8,6 +8,18 @@ dan proyek ini mengikuti [Semantic Versioning](https://semver.org/lang/id/).
 > File ini dibuat otomatis dari `lib/changelog.ts` — jangan edit langsung di
 > sini, edit sumbernya lalu jalankan `npm run changelog:generate`.
 
+## [1.76.1] - 2026-11-28
+
+_Halaman Login Hotspot: gambar latar mengecil mengikuti layar HP_
+
+### Diperbaiki
+
+- Mode latar "Utuh + kabur" kini juga berlaku di HP tegak: gambar latar mengecil mengikuti lebar layar dan tetap utuh, sisa layar diisi gambar yang sama dalam keadaan kabur. Sebelumnya di HP gambar dipaksa memenuhi layar sehingga terlihat membesar dan terpotong (desain Minimal dan Poster).
+
+### Diubah
+
+- Halaman login baru memakai "Utuh + kabur" sebagai pilihan latar bawaan. Halaman yang sudah tersimpan tetap memakai pilihan lamanya; pilih "Utuh + kabur" di bagian Latar agar gambar mengikuti ukuran layar.
+
 ## [1.76.0] - 2026-11-24
 
 _Halaman Login Hotspot: tombol Coba gratis_

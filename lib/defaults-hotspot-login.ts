@@ -62,7 +62,7 @@ export function createDefaultHotspotLoginConfig(): HotspotPageConfig {
     bgImageName: "",
     bgOverlay: 0,
     bgPosition: "center",
-    bgFit: "cover",
+    bgFit: "blur",
     loginMode: "voucher",
     showModeSwitch: true,
     placeholderVoucher: "",

@@ -27,6 +27,25 @@ export const CHANGE_TYPE_LABEL: Record<ChangeType, string> = {
 /** Terbaru di paling atas. */
 export const CHANGELOG: Release[] = [
   {
+    version: "1.76.1",
+    date: "2026-11-28",
+    title: "Halaman Login Hotspot: gambar latar mengecil mengikuti layar HP",
+    changes: [
+      {
+        type: "fixed",
+        items: [
+          "Mode latar \"Utuh + kabur\" kini juga berlaku di HP tegak: gambar latar mengecil mengikuti lebar layar dan tetap utuh, sisa layar diisi gambar yang sama dalam keadaan kabur. Sebelumnya di HP gambar dipaksa memenuhi layar sehingga terlihat membesar dan terpotong (desain Minimal dan Poster).",
+        ],
+      },
+      {
+        type: "changed",
+        items: [
+          "Halaman login baru memakai \"Utuh + kabur\" sebagai pilihan latar bawaan. Halaman yang sudah tersimpan tetap memakai pilihan lamanya; pilih \"Utuh + kabur\" di bagian Latar agar gambar mengikuti ukuran layar.",
+        ],
+      },
+    ],
+  },
+  {
     version: "1.76.0",
     date: "2026-11-24",
     title: "Halaman Login Hotspot: tombol Coba gratis",
